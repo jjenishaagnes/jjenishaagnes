@@ -6,6 +6,20 @@ Passionate about software development, exploring AI, and building practical proj
 
 ---
 
+## 🛠️ Technical Skills
+
+**Programming Languages:** Python, Java, C++, JavaScript, Dart
+
+**Web Development:** HTML, CSS, Django, Bootstrap
+
+**Mobile Development:** Flutter
+
+**Database & Backend:** Firebase, Cloud Firestore, MS SQL
+
+**Tools:** VS Code, Git, GitHub
+
+---
+
 ## 🏥 AyurCare+ – Ayurvedic Healthcare Management Application
 
 AyurCare+ is a mobile-based healthcare management application developed using Flutter and Dart to simplify and organize Ayurvedic healthcare services. It provides a unified platform for patients and doctors to manage appointments, track consultation queues, handle prescriptions, explore Ayurvedic medicines, and access wellness resources.
