@@ -19,4 +19,16 @@ Passionate about software development, exploring AI, and building practical proj
 **Tools:** VS Code, Git, GitHub
 
 ---
+---
 
+## 🚀 Featured Projects
+
+### 🏥 AyurCare+
+A Flutter-based Ayurvedic healthcare management application.
+
+[Explore AyurCare+ →](./AyurCare%2B/README.md)
+
+### 🛍️ TeenXclusive
+A Django-based e-commerce website designed for teenagers.
+
+[Explore TeenXclusive →](./TeenXclusive/README.md)
