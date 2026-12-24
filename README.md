@@ -1,3 +1,11 @@
+# Hi, I'm Jenisha Agnes! 👋
+
+🎓 Computer Science Graduate | Aspiring Software Developer
+
+Passionate about software development, exploring AI, and building practical projects while continuously learning new technologies.
+
+---
+
 ## 🏥 AyurCare+ – Ayurvedic Healthcare Management Application
 
 AyurCare+ is a mobile-based healthcare management application developed using Flutter and Dart to simplify and organize Ayurvedic healthcare services. It provides a unified platform for patients and doctors to manage appointments, track consultation queues, handle prescriptions, explore Ayurvedic medicines, and access wellness resources.
